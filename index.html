@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shantanu Paul — EEE Graduate · RTL Design &amp; Verification</title>
+  <meta name="description" content="Shantanu Paul — Electrical &amp; Electronic Engineering graduate focusing on RTL Design, SystemVerilog, and Functional Verification.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shantanu Paul — RTL Design &amp; Functional Verification">
+  <meta property="og:description" content="Electrical &amp; Electronic Engineering graduate focusing on Verilog, SystemVerilog RTL design, and UVM verification. Portfolio and CV.">
+  <meta property="og:url" content="https://shantanu-paul.github.io/">
+  <meta name="theme-color" content="#0e7c5a">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a href="#top" class="brand">Shantanu Paul</a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="bar-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark theme" title="Toggle light/dark theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <h1>Shantanu Paul</h1>
+      <p class="lede">Electrical &amp; Electronic Engineering graduate in Dhaka focusing on RTL design, SystemVerilog, and functional verification.</p>
+      <p class="now">Currently an intern at ADN Semiconductor, training on RTL implementation, verification workflows, and CDC FIFOs.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn">Get in touch</a>
+        <a href="#projects" class="link">See projects</a>
+        <button type="button" class="link" id="print-cv">Save as PDF</button>
+      </div>
+      <p class="hero-socials">
+        <a href="https://github.com/shantanu-paul" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true">/</span>
+        <a href="https://www.linkedin.com/in/paulshantanu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span aria-hidden="true">/</span>
+        <a href="https://www.facebook.com/shantanu.pall/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </p>
+
+      <figure class="scope">
+        <div class="scope-bar">
+          <span class="scope-title" id="wave-title">AMBA APB // UART TX WAVEFORM</span>
+          <div class="scope-controls" role="group" aria-label="Waveform design selector">
+            <button type="button" class="scope-btn active" data-mode="apb-uart">APB-UART</button>
+            <button type="button" class="scope-btn" data-mode="alu">8-bit ALU</button>
+            <button type="button" class="scope-btn" data-mode="fsm">Traffic FSM</button>
+            <button type="button" class="scope-btn" data-mode="cdc">CDC FIFO</button>
+            <button type="button" class="scope-btn" id="wave-sweep" aria-pressed="true">Auto Sweep</button>
+          </div>
+        </div>
+        <div id="wave" role="img" aria-label="Interactive digital hardware timing diagram. Move cursor to probe signals."></div>
+        <div class="scope-readout" id="wave-readout" aria-live="polite">
+          <span>Move cursor across the waveform to probe signal values</span>
+        </div>
+        <figcaption id="wave-caption">APB write latching 0x55 ('U'), followed by UART serial frame transmission (Start, 8 data bits LSB-first, Stop).</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="sec wrap">
+      <h2>About</h2>
+      <div class="body prose">
+        <p>I’m an Electrical and Electronic Engineering graduate from BRAC University with a solid foundation in semiconductor technology, digital electronics, and VLSI design, backed by ongoing industry training and hands-on project work in digital hardware design and verification.</p>
+        <p>At ADN Semiconductor I train on SystemVerilog RTL, Clock Domain Crossing (CDC) FIFO concepts, and functional verification workflows, building toward a career in digital hardware and semiconductor engineering.</p>
+        <dl class="facts">
+          <div><dt>Location</dt><dd>Dhanmondi, Dhaka, Bangladesh</dd></div>
+          <div><dt>Degree</dt><dd>B.Sc. in EEE, 2022–2026</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="experience" class="sec wrap">
+      <h2>Experience</h2>
+      <div class="body">
+        <article class="row">
+          <p class="when live">Present</p>
+          <div>
+            <h3>ADN Semiconductor</h3>
+            <p class="role">Intern</p>
+            <ul>
+              <li>Receive technical training under a senior engineer on SystemVerilog, RTL implementation, and functional verification.</li>
+              <li>Work on Clock Domain Crossing (CDC) FIFO concepts through training and practical exercises.</li>
+              <li>Build an understanding of digital hardware design, verification workflows, and semiconductor engineering practice.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="row">
+          <p class="when">Oct 2025</p>
+          <div>
+            <h3>ULKASEMI Pvt. Limited</h3>
+            <p class="role">Industrial attachment</p>
+            <ul><li>Observed ASIC development workflows covering functional verification, synthesis, and physical design fundamentals.</li></ul>
+          </div>
+        </article>
+        <article class="row">
+          <p class="when">Sep–Oct 2025</p>
+          <div>
+            <h3>Neural Semiconductor</h3>
+            <p class="role">Industrial attachment</p>
+            <ul><li>Joined technical sessions on digital design, ASIC development flow, verification methodology, and semiconductor layout fundamentals.</li></ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="sec wrap">
+      <h2>Projects</h2>
+      <div class="body">
+        <article class="proj lead">
+          <h3>APB-UART IP core: RTL design and UVM verification</h3>
+          <ul>
+            <li>Built a SystemVerilog UART IP core with an AMBA APB interface and memory-mapped control and status registers.</li>
+            <li>Implemented clock-domain crossing with asynchronous FIFOs and Gray-code pointer synchronization between independent clock domains.</li>
+            <li>Developed a UVM environment with APB and UART agents, constrained-random stimulus, and a self-checking scoreboard.</li>
+            <li>Ran simulation, waveform analysis, and debugging in Vivado Simulator with automated test workflows.</li>
+          </ul>
+          <p class="stack">SystemVerilog, AMBA APB, UVM, CDC and async FIFO, Vivado Simulator</p>
+        </article>
+        <article class="proj">
+          <h3>ALU: RTL design and functional verification</h3>
+          <p>A Verilog ALU with multiple arithmetic and logical operations, checked with directed tests, simulation, and waveform debugging.</p>
+          <p class="stack">Verilog, testbench, waveform debug</p>
+        </article>
+        <article class="proj">
+          <h3>Digital alarm clock and FSM traffic controller</h3>
+          <p>Sequential logic, timing-based control, and finite-state-machine behavior in Verilog, verified with testbenches.</p>
+          <p class="stack">Verilog, FSM, simulation</p>
+        </article>
+        <article class="proj">
+          <h3>Embedded voting system (ATmega32)</h3>
+          <p>A microcontroller-based voting system in Embedded C/C++, with firmware integrated into the hardware.</p>
+          <p class="stack">Embedded C/C++, ATmega32, firmware</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="sec wrap">
+      <h2>Skills</h2>
+      <dl class="body skills">
+        <div><dt>Digital design</dt><dd>Verilog, SystemVerilog, RTL design, combinational and sequential logic, finite state machines</dd></div>
+        <div><dt>Functional verification</dt><dd>UVM, testbench development, directed tests, constrained-random verification, simulation and waveform analysis, debugging</dd></div>
+        <div><dt>Semiconductor fundamentals</dt><dd>VLSI design, ASIC design flow, logic synthesis, physical design fundamentals</dd></div>
+        <div><dt>Tools and programming</dt><dd>AMD Xilinx Vivado Simulator, Cadence (exposure), Git, Makefiles, Linux CLI, Python, C/C++, MATLAB</dd></div>
+      </dl>
+    </section>
+
+    <section id="education" class="sec wrap">
+      <h2>Education</h2>
+      <div class="body">
+        <article class="row">
+          <p class="when">2022–2026</p>
+          <div>
+            <h3>BRAC University</h3>
+            <p class="role">B.Sc. in Electrical and Electronic Engineering</p>
+            <p class="small">Coursework: VLSI Design, Digital Logic Design, Embedded Systems, Electronics, Microprocessors</p>
+          </div>
+        </article>
+        <article class="row">
+          <p class="when">2018–2020</p>
+          <div>
+            <h3>Dhaka City College</h3>
+            <p class="role">Higher Secondary Certificate, GPA 5.00/5.00</p>
+          </div>
+        </article>
+        <article class="row">
+          <p class="when">2016–2018</p>
+          <div>
+            <h3>Birshreshtha Munshi Abdur Rouf Public College</h3>
+            <p class="role">Secondary School Certificate, GPA 5.00/5.00</p>
+          </div>
+        </article>
+        <article class="row">
+          <p class="when">Certifications</p>
+          <ul class="plain">
+            <li>VLSI RTL Design (RTL101), 2024</li>
+            <li>Robulution 2025 VLSI Competition, MIST</li>
+            <li>IoT and Embedded Systems, BRAC University</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="sec wrap">
+      <h2>Contact</h2>
+      <div class="body">
+        <p class="prose">Open to semiconductor and digital hardware engineering opportunities, verification discussions, and collaboration.</p>
+        <p class="mail">
+          <a href="mailto:shantanu.paul.ee@gmail.com">shantanu.paul.ee@gmail.com</a>
+          <button type="button" class="copy-btn" data-copy="shantanu.paul.ee@gmail.com" aria-label="Copy email address">Copy</button>
+        </p>
+        <p class="phone">
+          <a href="tel:+8801709428290">+8801709428290</a>
+          <button type="button" class="copy-btn" data-copy="+8801709428290" aria-label="Copy phone number">Copy</button>
+        </p>
+        <p class="profiles">
+          <a href="https://github.com/shantanu-paul" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/paulshantanu" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://www.facebook.com/shantanu.pall/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Particle Name Finale -->
+  <section class="finale" aria-label="Interactive particle signature">
+    <div class="wrap finale-inner">
+      <canvas id="particle-canvas" aria-label="Shantanu Paul rendered in interactive particles"></canvas>
+    </div>
+  </section>
+
+  <footer class="site-footer wrap">
+    <p>&copy; <span id="year">2026</span> Shantanu Paul</p>
+    <p>Dhanmondi, Dhaka, Bangladesh</p>
+  </footer>
+
+  <!-- Dedicated 1-Page A4 Printable CV -->
+  <article class="print-cv" aria-hidden="true">
+    <header class="cv-head">
+      <h1>Shantanu Paul</h1>
+      <p>Dhanmondi, Dhaka, Bangladesh</p>
+      <p>
+        Mobile: +8801709428290
+        &nbsp;|&nbsp;
+        Email: shantanu.paul.ee@gmail.com
+        &nbsp;|&nbsp;
+        LinkedIn: linkedin.com/in/paulshantanu
+      </p>
+    </header>
+
+    <section class="cv-sec">
+      <h2>Career Objective</h2>
+      <p>Electrical and Electronic Engineering graduate with a strong foundation in semiconductor technology, digital electronics, and VLSI design, complemented by ongoing industry training and hands-on project experience in RTL design and functional verification. Seeking an opportunity in semiconductor and digital hardware engineering to apply my skills in Verilog, SystemVerilog, and verification workflows while learning and contributing to reliable hardware development.</p>
+    </section>
+
+    <section class="cv-sec">
+      <h2>Education</h2>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>BRAC University</strong><span>2022–2026</span></div>
+        <div class="cv-line"><span>B.Sc. in Electrical and Electronic Engineering</span></div>
+        <p class="cv-note"><em>Relevant Coursework:</em> VLSI Design, Digital Logic Design, Embedded Systems, Electronics, Microprocessors</p>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>Dhaka City College</strong><span>2018–2020</span></div>
+        <div class="cv-line"><span>Higher Secondary Certificate</span><span>GPA: 5.00/5.00</span></div>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>Birshreshtha Munshi Abdur Rouf Public College</strong><span>2016–2018</span></div>
+        <div class="cv-line"><span>Secondary School Certificate</span><span>GPA: 5.00/5.00</span></div>
+      </div>
+    </section>
+
+    <section class="cv-sec">
+      <h2>Experience</h2>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>ADN Semiconductor – Intern</strong><span>Present</span></div>
+        <ul>
+          <li>Receive technical training under the guidance of a senior engineer on SystemVerilog, RTL implementation, and functional verification.</li>
+          <li>Currently working on Clock Domain Crossing (CDC) FIFO concepts as part of ongoing semiconductor engineering training and practical exercises.</li>
+          <li>Develop an understanding of digital hardware design, verification workflows, and semiconductor engineering practices through guided learning.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-sec">
+      <h2>Industrial Attachments</h2>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>ULKASEMI Pvt. Limited</strong><span>Oct 2025</span></div>
+        <ul>
+          <li>Observed ASIC development workflows involving functional verification, synthesis, and physical design fundamentals.</li>
+        </ul>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>Neural Semiconductor</strong><span>Sep 2025–Oct 2025</span></div>
+        <ul>
+          <li>Participated in technical sessions covering digital design, ASIC development flow, verification methodology, and semiconductor layout fundamentals.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-sec">
+      <h2>Projects</h2>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>APB-UART IP Core: RTL Design and UVM Verification</strong></div>
+        <ul>
+          <li>Worked on a SystemVerilog-based UART IP core featuring an AMBA APB interface and memory-mapped control and status registers.</li>
+          <li>Studied and implemented clock-domain crossing techniques using asynchronous FIFOs and Gray-code pointer synchronization for data transfer between independent clock domains.</li>
+          <li>Developed a UVM-based verification environment with APB and UART agents, constrained-random stimulus, and a self-checking scoreboard.</li>
+          <li>Performed simulation, waveform analysis, and debugging using Vivado Simulator and automated test workflows.</li>
+        </ul>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>RTL Design and Functional Verification of ALU</strong></div>
+        <ul>
+          <li>Designed an Arithmetic Logic Unit (ALU) in Verilog supporting multiple arithmetic and logical operations.</li>
+          <li>Developed directed test cases and checked functionality through simulation, waveform analysis, and debugging.</li>
+        </ul>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>Digital Alarm Clock and FSM-Based Traffic Controller</strong></div>
+        <ul>
+          <li>Designed sequential logic, timing-based control, and finite-state-machine behavior using Verilog.</li>
+          <li>Verified functional scenarios through testbench development and simulation.</li>
+        </ul>
+      </div>
+      <div class="cv-entry">
+        <div class="cv-line"><strong>Embedded Voting System (ATmega32)</strong></div>
+        <ul>
+          <li>Developed a microcontroller-based voting system using Embedded C/C++, integrating firmware with hardware components.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-sec">
+      <h2>Technical Skills</h2>
+      <div class="cv-skills">
+        <p><strong>Digital Design:</strong> Verilog, SystemVerilog, RTL Design, Combinational and Sequential Logic, Finite State Machines (FSM)</p>
+        <p><strong>Functional Verification:</strong> UVM, Testbench Development, Directed Test Cases, Constrained-Random Verification, Simulation, Waveform Analysis, Debugging</p>
+        <p><strong>Semiconductor Fundamentals:</strong> VLSI Design, ASIC Design Flow, Logic Synthesis, Physical Design Fundamentals</p>
+        <p><strong>EDA Tools and Development:</strong> AMD Xilinx Vivado Simulator, Cadence (exposure), Git, Makefiles, Linux CLI</p>
+        <p><strong>Programming:</strong> Python, C, C++, MATLAB</p>
+      </div>
+    </section>
+
+    <section class="cv-sec">
+      <h2>Certifications</h2>
+      <p>VLSI RTL Design (RTL101) – 2024 &nbsp;|&nbsp; Robulution 2025 VLSI Competition – MIST &nbsp;|&nbsp; IoT and Embedded Systems – BRAC University</p>
+    </section>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
